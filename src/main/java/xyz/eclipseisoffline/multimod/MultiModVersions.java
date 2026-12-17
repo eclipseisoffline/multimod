@@ -3,7 +3,7 @@ package xyz.eclipseisoffline.multimod;
 public final class MultiModVersions {
     public static final String MIXIN_VERSION = "0.17.4+mixin.0.8.7";
     public static final String MIXIN_EXTRAS_VERSION = "0.5.5";
-    public static final String FABRIC_LOADER_VERSION = "0.19.5";
+    public static final String FABRIC_LOADER_VERSION = "0.20.1";
     public static final int JAVA_VERSION = 25;
 
     private MultiModVersions() {}
